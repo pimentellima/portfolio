@@ -30,6 +30,12 @@ export default async function StackPage() {
                             Next.js
                         </span>
                     </div>
+                     <div>
+                        <span>•</span>{" "}
+                        <span className="text-primary font-semibold">
+                            Convex
+                        </span>
+                    </div>
                     <div>
                         <span>•</span>{" "}
                         <span className="text-primary font-semibold">
