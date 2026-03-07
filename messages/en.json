@@ -47,7 +47,7 @@
 	,
 	"stack": {
 		"title": "My stack",
-		"p1": "Currently I focus on front-end development and I commonly use the following stack in my projects:",
+		"p1": "Currently I focus on front-end development and I use the following stack in my projects:",
 		"p2": "I choose React.js for community support, Next.js for fast iteration, Tailwind CSS for productivity boosts, Drizzle ORM for being lightweight and flexible, and shadcn/ui for ready-to-use customizable components.",
 		"alsoWorked": "I have also worked with",
 		"counting": "and counting..."
